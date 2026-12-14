@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Air, Elsewhere — Process Journal</title>
+</head>
+<body>
+<article>
+<h1>Air, Elsewhere</h1>
+<p><strong>TDF Physical Computing · Project 2 · Ambient Display</strong></p>
+<p>Process journal by Chloe Huang · November 22–29, 2026</p>
+<p>Air, Elsewhere translates Berkeley’s air quality and wind into light and motion inside a small enclosure. PM2.5 sets the color of an 8 × 8 LED matrix, and wind speed sets how quickly a column of mirrors swings. A diffuser softens the LEDs into a field of light. I wanted the atmosphere to change slowly enough to be noticed from the corner of the eye, without a screen on the object.</p>
+
+<h2>November 22, 2026 · Fabrication · Giving air a physical form</h2>
+<p>I explored an enclosure that layered a dark base, a transparent viewing chamber and a moving reflective element. A sculpted, skyline-like top was one early way to frame the idea of a city. The first layout studies clarified what the object actually needed: a place for the light to spread, support for a vertical moving shaft, access to the electronics and room for a separate mist source.</p>
+<p>The design question became how much of the enclosure could disappear visually while still making the mechanism easy to test. I separated the top, base, viewing panels and mirror hardware so that I could revisit one part without remaking the whole object.</p>
+
+<h2>November 22, 2026 · Microelectronics · Planning separate tests for light and motion</h2>
+<p>I mapped the planned outputs before trying to run them together. The ESP32 would control an addressable LED matrix and a micro servo. Light would carry the air-quality signal while the mirrors would carry the wind signal. The mist source would have its own supply and remain physically separate from the dry electronics.</p>
+<p>I chose a staged test order: get a serial response from the controller, check the servo without the mirror load, confirm that the LED matrix can receive a known test pattern, then combine the outputs. That sequence gave me a way to distinguish a software response from a motor or light that was actually receiving power.</p>
+
+<h2>November 23, 2026 · Fabrication · Printing the joint before the whole object</h2>
+<p>The early render helped me examine the relationship between mist, reflection and the enclosure. At the printer, the immediate question was smaller: would the shaft, clamps, fasteners and lower support actually fit? I handled a fit coupon and dry-assembled the square shaft before committing to the larger parts. The coupon made assembly tolerance tangible. A part can fit in CAD and still be hard to insert, turn or remove with a real print.</p>
+<figure><img src="assets/early-concept.jpg" alt="Early concept rendering of the atmospheric enclosure"><figcaption>Early concept rendering, November 23. The image records an intended material and lighting arrangement.</figcaption></figure>
+<figure><img src="assets/fit-tests.jpg" alt="Two process photographs showing a tolerance coupon and a shaft dry fit"><figcaption>November 23. The small printed samples let me check the interface before spending a full print on the housing.</figcaption></figure>
+
+<h2>November 24, 2026 · Fabrication · Splitting the base after print failures</h2>
+<p>The large one-piece base repeatedly failed to print, so I split the 200 × 160 mm footprint into two independent pieces. The replacement halves were modeled at 96 × 160 × 56 mm and 104 × 160 × 56 mm. The split kept the foot mounting and viewing-panel slots aligned with the enclosure while making each half a separate print.</p>
+<p>The seam added a new assembly problem: the two sides had to sit flat and stay aligned where the acrylic entered the slot. I checked the fastener access and kept the bottom plate as a common alignment surface. I also moved toward a simple flat top so the next print could prove the servo mounting and fit before any decorative roof work.</p>
+<figure><img src="assets/split-base.jpg" alt="CAD and assembly documentation for the two-piece base"><figcaption>The split-base drawing records the seam, fasteners and alignment surfaces. It is a design check of the replacement parts.</figcaption></figure>
+
+<h2>November 27, 2026 · Fabrication · Making the mirror drive serviceable</h2>
+<p>I dry-fitted the MG90S in a printed bracket above the flat lid. The bracket clamps the servo body. The circular opening provides room for the horn to move, and the horn engages a fork on the square shaft below the lid. The lower support locates the shaft. I could see which parts were responsible for driving the shaft and which parts were responsible for keeping it aligned.</p>
+<p>The mirror trays changed the order of assembly. Once a mirror was in its tray, reaching the screws behind it became much harder. The fitting photos made the tool-access problem visible, so I planned to install and tighten the tray hardware before seating the mirrors. Keeping the trays and clamps as separate parts also gave me a way to rework one level independently.</p>
+<figure><img src="assets/lid-drive.jpg" alt="Servo clamp, horn clearance and shaft dry-fit photographs"><figcaption>November 27. I checked the clamp, the movement envelope at the lid and the shaft alignment separately.</figcaption></figure>
+<figure><img src="assets/mirror-hardware.jpg" alt="Photographs of a mirror tray, fasteners behind the tray, and the assembled column"><figcaption>November 27. The tray edges hold the mirrors, but the concealed screws determine the useful assembly order.</figcaption></figure>
+
+<h2>November 27, 2026 · Microelectronics · Isolating power from signal problems</h2>
+<p>I started with the Feather on a breadboard and a 74AHCT125 buffer between its logic outputs and the 5 V peripherals. I drew the signal and power paths separately because both can produce the same symptom: the software responds, but the actuator does nothing. USB powered the Feather on the bench while a regulated external 5 V supply powered the buffer, LED matrix and servo. The branches shared ground.</p>
+<p>For the servo, a short back-and-forth command on the unloaded horn gave a clearer result than a small isolated twitch. I increased the sweep in stages with the horn unloaded. Fitting the mirror shaft was a separate check because alignment, available travel and load all change once the mechanism is assembled.</p>
+<figure><img src="assets/bench-wiring.jpg" alt="Bench photographs of Feather wiring, the labeled LED matrix connectors, and the 5 V terminal"><figcaption>November 27. I traced the board pins, the labeled matrix connectors and the supply terminal before combining the tests.</figcaption></figure>
+<figure><img src="assets/signal-and-power.png" alt="Functional diagram tracing LED data and servo PWM through the level shifter and showing the shared ground and 5 V branch"><figcaption>Signal and power analysis. GPIO 27 feeds LED data through the buffer and a 330 Ω series resistor. GPIO 33 drives the servo through the other buffer channel. The 5 V supply and the shared ground complete the electrical paths.</figcaption></figure>
+
+<h2>November 28, 2026 · Fabrication · Separating the wet and dry areas</h2>
+<p>The open-cup mist test on November 27 produced visible mist, but the shallow container let water splash out. I revised the layout so a taller rectangular reservoir could sit directly on the right side of the base. A dedicated lid opening gives mist a route upward, and a rear exit keeps the wet-side cable separate from the board and its connections.</p>
+<p>I kept the left-side frosted acrylic for diffusion and used a separate support bridge under the mirror shaft. The bridge gives the shaft a mechanical support independent of the acrylic, and the reservoir can be lifted out. The CAD revision still needed a real check for leakage, condensation and cable clearance with the lid in place.</p>
+<figure><img src="assets/wet-dry-tests.jpg" alt="Open-cup fog test, shaft support bridge, and open enclosure with electronics"><figcaption>November 27–28. The cup test, bridge dry fit and open-base photo show why the wet path, structural support and electronics occupy different parts of the enclosure.</figcaption></figure>
+<figure><img src="assets/waterbox-lid.jpg" alt="CAD plan of the revised reservoir lid and its openings"><figcaption>Reservoir lid study, November 28. The outlet and cable opening are modeled features awaiting a full wet test.</figcaption></figure>
+
+<h2>November 28, 2026 · Microelectronics · From a white test to a moving light field</h2>
+<p>The matrix stayed dark during several test runs even when the controller could receive commands. I verified that the data lead went to <code>DIN</code>, checked the common ground and revisited the 5 V screw terminal. After reseating the power connection, a full white test lit the matrix. This made the supply connection a stronger lead than changing the animation code. The build used a 1000 µF capacitor across the matrix supply near the input.</p>
+<p>With the matrix responding, I looked at the effect across all 64 pixels. A uniform color made the light read as one flat surface, and an early tint looked close to white. A copper-orange test made the movement easier to see. I kept the luminance wave across columns and later tuned the palette to move from a distinctly cold blue toward red-orange. The result uses one changing hue field with moving variation in brightness.</p>
+<figure><img src="assets/matrix-test.jpg" alt="The polarized bulk capacitor and unlit addressable LED matrix on the bench"><figcaption>November 28. These photos show the capacitor and matrix hardware. The white-light and wave observations came from the powered tests.</figcaption></figure>
+
+<h2>November 29, 2026 · Microelectronics · Turning a one-minute demo into an exhibit loop</h2>
+<p>A minute-long animation worked as a proof of concept, but the exhibit needed to run for an afternoon. I used Open-Meteo’s hourly data for Berkeley and paired PM2.5 and wind by timestamp. I stored four complete local days, November 23–26, so the display could move through genuinely different conditions before repeating. At the default speed each 24-hour day takes one minute. Interpolation between hourly samples keeps the color and motion from jumping abruptly.</p>
+<figure><img src="assets/berkeley-data.png" alt="Line charts for the actual four-day Berkeley PM2.5 and wind recording"><figcaption>Hourly source data. The two signals vary independently. The firmware maps the PM2.5 range to color and the wind series to the period of a bounded servo sweep.</figcaption></figure>
+<figure><img src="assets/system-overview.png" alt="System architecture showing how Berkeley hourly data becomes matrix color and mirror movement"><figcaption>System analysis. The same aligned hourly recording drives two different outputs. The LED matrix changes color and brightness, while the servo changes the orientation of the mirrors.</figcaption></figure>
+<p>The firmware tests confirmed that the Feather could run the stored sequence on startup, finish all 96 hours and return to the first hour of the next loop. I also kept a local Chrome control panel for setup. I separated the preview from USB control and made <strong>Connect Feather</strong> an explicit step because the preview could appear to work while the physical device was disconnected. The browser successfully connected to the board over USB.</p>
+<figure><img src="assets/firmware-flow.png" alt="Firmware flowchart from power-on through loading, interpolation, output and frame rollover"><figcaption>Firmware flow. The showcase starts from the recording on the board; USB is useful for bench adjustments.</figcaption></figure>
+<p>The controller reported a four-minute default. I checked the rollover with an accelerated test setting. My remaining exhibit check is an extended test with the mounted mirrors, the final power wiring and the reservoir in place, looking for binding, supply interruptions, splashes and condensation.</p>
+
+<h2>References</h2>
+<ul>
+<li><a href="https://open-meteo.com/en/docs/air-quality-api">Open-Meteo Air Quality API</a>, PM2.5 input</li>
+<li><a href="https://open-meteo.com/en/docs/historical-weather-api">Open-Meteo Historical Weather API</a>, wind-speed input</li>
+<li><a href="https://learn.adafruit.com/adafruit-esp32-feather-v2/pinouts">Adafruit ESP32 Feather V2 pinout</a></li>
+<li><a href="https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf">TI SN74AHCT125 datasheet</a></li>
+</ul>
+</article>
+</body>
+</html>

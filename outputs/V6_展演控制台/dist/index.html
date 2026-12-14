@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Air, Elsewhere · Exhibit Controls</title>
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+<main>
+  <header class="masthead">
+    <h1>Air, Elsewhere</h1>
+    <div class="device">
+      <div id="connection" class="status" data-state="offline">Feather not connected</div>
+      <button type="button" id="connect" class="secondary" hidden>Connect Feather</button>
+    </div>
+  </header>
+
+  <div class="layout">
+    <section class="controls" aria-label="Playback controls">
+      <div class="actions">
+        <button type="button" id="start" class="primary" disabled>Start Loop</button>
+        <button type="button" id="stop" class="secondary" disabled>Stop</button>
+      </div>
+      <p id="message" class="feedback" role="status">Loading playback controls…</p>
+      <fieldset aria-label="Playback settings">
+        <label class="field">Playback Dates
+          <select id="source"><option value="saved">Berkeley · 4 days (offline)</option><option value="custom">Berkeley · Custom dates (online)</option></select>
+        </label>
+        <div id="custom" hidden>
+          <div class="date-fields"><label class="field">Start Date<input id="from" type="date" min="2024-01-01"></label><label class="field">End Date<input id="to" type="date" min="2024-01-01"></label></div>
+          <button type="button" id="load" class="secondary">Load Dates</button>
+          <p class="hint">Choose up to 7 days. Today and later include forecasts.</p>
+        </div>
+        <label class="field">Time per Day
+          <select id="speed"><option value="30">30 seconds</option><option value="60" selected>1 minute</option><option value="120">2 minutes</option><option value="180">3 minutes</option><option value="300">5 minutes</option></select>
+        </label>
+        <p id="duration" class="hint">4 min per loop</p>
+      </fieldset>
+      <fieldset aria-label="Mirror settings">
+        <div class="motion"><label for="motion">Mirror Motion</label><input type="checkbox" id="motion" checked></div>
+        <label class="field" for="pace">Mirror Speed</label>
+        <select id="pace"><option value="0">Slow</option><option value="1" selected>Standard</option><option value="2">More variation with wind</option></select>
+        <p class="hint">Keep lasers off. Check that the mirror can swing freely.</p>
+      </fieldset>
+    </section>
+
+    <section class="view" aria-label="Light and data">
+      <div class="view-header"><span>BERKELEY, CA</span><span id="mode">Light Preview</span></div>
+      <div class="atmosphere">
+        <canvas id="matrix" width="720" height="390" aria-label="Animated wave preview on the 8×8 LED matrix"></canvas>
+      </div>
+      <div class="data">
+        <div><div class="metric-label">Local Time</div><strong id="timestamp">—</strong></div>
+        <div><div class="metric-label">PM2.5 <span>µg/m³</span></div><strong id="pm">—</strong></div>
+        <div><div class="metric-label">Wind Speed <span>km/h</span></div><strong id="wind">—</strong></div>
+      </div>
+      <div class="timeline">
+        <div class="timeline-label"><span id="dates">—</span><span id="round">Loop 1</span></div>
+        <div id="segments" aria-label="Playback progress"></div>
+      </div>
+    </section>
+  </div>
+  <footer><a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Data from Open-Meteo</a></footer>
+</main>
+<script id="built-in-data" type="application/json">
+{
+  "start": 1795420800,
+  "startDate": "2026-11-23",
+  "endDate": "2026-11-26",
+  "samples": [
+    [29.6,5.9],[30,5.5],[27,6.5],[23.6,6.2],[27.2,10.4],[22.3,6.5],[18.5,6.5],[17.7,6.5],[18.2,8.3],[18,6.7],[16.8,8.7],[16.1,9.1],[15.1,7.3],[13.7,7],[13.2,7.3],[13.6,9.3],[12.1,9.4],[13.6,8],[15.8,6.5],[17.8,5.9],[19.6,4.7],[22.3,4.9],[24.2,4.5],[25.1,4.8],
+    [24.9,5.5],[24.7,5.5],[24.6,6.2],[25,7.1],[24.3,8.3],[23.4,6.8],[22.6,5.9],[23.2,6.8],[23.6,7],[23,6.6],[20.1,7.1],[17.8,7.5],[14.1,8.3],[11.2,7.8],[9.4,8.9],[8,10.3],[8.7,6.5],[9.8,7.1],[10,9.6],[9.5,7.2],[8.7,9.3],[8.2,12.9],[6.8,10.1],[5.1,7.8],
+    [4,7.6],[3.5,7.6],[3.3,7.3],[3.4,7.6],[8.4,8.3],[8.4,7.7],[9,8.2],[10.2,8.3],[11.2,8.9],[10.7,9.2],[10.3,11.3],[10.4,11],[10.5,12.3],[10.4,9.9],[9.9,8.6],[8.3,8.1],[10.7,6.1],[13.7,4.8],[18.6,5.3],[23.3,5.7],[27.2,5.6],[30.2,5.2],[32.9,5.8],[34.6,6],
+    [33.8,5.8],[30.7,4.5],[27.8,5.2],[25,4.9],[20.1,7.1],[20.8,5.8],[20.8,5.6],[21.1,4.8],[21.9,6.1],[22.3,5.4],[21.1,6],[18.5,7.1],[10,8.3],[8.7,8.2],[8.3,7.3],[8.3,6.3],[12.1,4],[15.5,4.7],[19.2,4.3],[22.9,4.7],[27.5,5.5],[31.2,6.2],[34,6.8],[35.4,6.2]
+  ]
+}
+</script>
+</body>
+</html>

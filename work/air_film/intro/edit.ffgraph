@@ -1,0 +1,8 @@
+[0:v]fps=24,trim=duration=4.75,setpts=PTS-STARTPTS,split=2[base1][base2];
+[1:v]fps=24,trim=duration=4.75,setpts=PTS-STARTPTS,scale=1904:1072:flags=lanczos,setsar=1[footage];
+[base1][footage]overlay=x=1752:y=544[scene1];
+[scene1][3:v]overlay=0:0,setsar=1,format=yuv420p[first];
+[2:v]scale=1340:1426:flags=lanczos,format=rgba[cad];
+[base2][cad]overlay=x=2034:y=367[scene2];
+[scene2][4:v]overlay=0:0,setsar=1,format=yuv420p[second];
+[first][second]xfade=transition=fade:duration=0.5:offset=4.25,format=yuv420p[out]

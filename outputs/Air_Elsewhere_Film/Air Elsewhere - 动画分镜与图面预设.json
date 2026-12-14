@@ -1,0 +1,275 @@
+{
+  "version": 1,
+  "global": {
+    "background": "#ffffff",
+    "line": "#000000",
+    "text": "#686868",
+    "width": 0.8,
+    "style": "solid",
+    "explode": 1,
+    "yaw": -32,
+    "pitch": 16,
+    "zoom": 1,
+    "labels": true,
+    "language": "en",
+    "accents": true,
+    "leaderStyle": "dash",
+    "leaderWidth": 0.9,
+    "guides": true,
+    "cutaway": true
+  },
+  "parts": {
+    "feather": {
+      "color": "#99adff"
+    },
+    "laser1": {
+      "color": "#d88fff"
+    },
+    "laser2": {
+      "color": "#d78fff"
+    },
+    "laser3": {
+      "color": "#d78fff"
+    },
+    "servo": {
+      "color": "#a9cf54"
+    },
+    "horn": {
+      "color": "#a9cf54"
+    },
+    "mist": {
+      "color": "#ff7a4c"
+    },
+    "mirror1": {
+      "color": "#7ceeec"
+    },
+    "mirror2": {
+      "color": "#7deeec"
+    },
+    "mirror3": {
+      "color": "#7deeec"
+    },
+    "fork": {
+      "color": "#ff7a7a"
+    }
+  },
+  "production": {
+    "title": "Air, Elsewhere",
+    "savedOn": "2026-12-01",
+    "status": "Reference only. Begin animation when requested.",
+    "typography": {
+      "family": "Repo",
+      "scope": "All on-screen type in the assembly animation, including part labels, view names, and titles.",
+      "localFontDirectory": "/Users/chloe_huang/Downloads/repo",
+      "fontFile": "Repo.otf",
+      "weight": "Regular"
+    },
+    "sequence": [
+      {
+        "view": "axonometric",
+        "yaw": -32,
+        "pitch": 16,
+        "fromExplosion": 1,
+        "toExplosion": 0,
+        "transition": "Animate the exploded parts moving into their assembled locations.",
+        "projection": "orthographic",
+        "cameraOrientation": "front-left"
+      },
+      {
+        "view": "front",
+        "yaw": 0,
+        "pitch": 0,
+        "fromExplosion": 1,
+        "toExplosion": 0,
+        "transition": "Briefly hold the exploded front view, then hard cut to the assembled front view.",
+        "projection": "orthographic"
+      },
+      {
+        "view": "side",
+        "yaw": 90,
+        "pitch": 0,
+        "fromExplosion": 1,
+        "toExplosion": 0,
+        "transition": "Briefly hold the exploded side view, then hard cut to the assembled side view.",
+        "projection": "orthographic"
+      },
+      {
+        "view": "top",
+        "yaw": 0,
+        "pitch": 90,
+        "fromExplosion": 1,
+        "toExplosion": 0,
+        "transition": "Briefly hold the exploded top view, then hard cut to the assembled top view.",
+        "projection": "orthographic",
+        "explodedOffsetsMm": {
+          "roof": [
+            0,
+            30,
+            185
+          ],
+          "corners": [
+            0,
+            30,
+            170
+          ],
+          "glazingFront": [
+            0,
+            -3.5,
+            24
+          ],
+          "glazingBack": [
+            0,
+            65.5,
+            46
+          ],
+          "glazingLeft": [
+            -35.5,
+            31,
+            26
+          ],
+          "glazingRight": [
+            35.5,
+            31,
+            30
+          ],
+          "laser1": [
+            -30,
+            145,
+            230
+          ],
+          "laser2": [
+            -6,
+            241.5,
+            284
+          ],
+          "laser3": [
+            70,
+            144,
+            243
+          ],
+          "servoFrame": [
+            -39,
+            248,
+            236
+          ],
+          "servo": [
+            22,
+            248.38,
+            248
+          ],
+          "horn": [
+            84,
+            248,
+            215
+          ],
+          "fork": [
+            -103,
+            222,
+            124
+          ],
+          "shaft": [
+            -103,
+            135,
+            107
+          ],
+          "bearing": [
+            -103,
+            177,
+            117
+          ],
+          "bridge": [
+            -188,
+            235,
+            105
+          ],
+          "mirror1": [
+            -180,
+            82.75,
+            80
+          ],
+          "mirror2": [
+            -180,
+            143.25,
+            94
+          ],
+          "mirror3": [
+            -180,
+            174.75,
+            106
+          ],
+          "diffuser": [
+            -189.5,
+            -8.5,
+            88
+          ],
+          "feather": [
+            -176,
+            -132,
+            70
+          ],
+          "led": [
+            -176,
+            -136,
+            54
+          ],
+          "breadboard": [
+            -171,
+            -264,
+            47
+          ],
+          "tank": [
+            152,
+            54,
+            78
+          ],
+          "tankLid": [
+            152,
+            149,
+            105
+          ],
+          "platform": [
+            241,
+            76,
+            62
+          ],
+          "baseLeft": [
+            -19,
+            -171,
+            -26
+          ],
+          "baseRight": [
+            -3,
+            -171,
+            -26
+          ],
+          "floorLeft": [
+            210.5,
+            -171,
+            -51
+          ],
+          "floorRight": [
+            238.35,
+            -171,
+            -51
+          ]
+        },
+        "cornerClipSpreadMm": 23
+      }
+    ],
+    "renderNotes": [
+      "Use white paper, black structural lines, medium-gray Repo text, and the saved part highlights.",
+      "Use parallel orthographic projection throughout. The opening view looks from the front-left to make the mirror column, LED matrix, Feather controller, and servo easier to read.",
+      "Keep the same camera angle for the exploded and assembled frames within each view.",
+      "Keep the mist transducer in the reservoir and use the cutaway to show it.",
+      "Place labels close to projected artwork with short leaders. Keep the 16:9 white frame clear on all four sides."
+    ],
+    "outputFrame": {
+      "width": 1920,
+      "height": 1080
+    },
+    "referenceStillFrame": {
+      "width": 3840,
+      "height": 2160
+    }
+  }
+}

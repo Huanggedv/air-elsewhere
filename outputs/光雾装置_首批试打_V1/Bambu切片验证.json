@@ -1,0 +1,34 @@
+{
+  "software": "BambuStudio 02.09.01.70, local CLI",
+  "test_printer": "A1 mini 0.4 nozzle (verification reference, NOT the user confirmed printer)",
+  "settings": {
+    "layer_height_mm": 0.2,
+    "wall_loops": 4,
+    "sparse_infill": "25% grid",
+    "material": "PLA Basic",
+    "scale": "100%",
+    "first_two_plates_support": false,
+    "laser_plate_support": true
+  },
+  "plates": [
+    {
+      "plate": "01",
+      "success": true,
+      "estimated_print_minutes": 70.9,
+      "filament_g": 37.7
+    },
+    {
+      "plate": "02",
+      "success": true,
+      "estimated_print_minutes": 65.9,
+      "filament_g": 36.48
+    },
+    {
+      "plate": "03",
+      "success": true,
+      "estimated_print_minutes": 33.8,
+      "filament_g": 16.16
+    }
+  ],
+  "note": "Core 3MF geometry opens in Bambu Studio. Delivered files contain no G-code or locked printer preset. Re-slice for the actual printer and filament. Physical print, fit, load and laser-path tests remain to be done."
+}

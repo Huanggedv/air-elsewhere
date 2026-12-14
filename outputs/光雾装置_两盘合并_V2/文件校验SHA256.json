@@ -1,0 +1,23 @@
+{
+  "3MF/01_START_fit_and_servo.3mf": "2f8d5aeec8d36817158fd7ebb22d901b6c4cf6cc829be35d571e8881d65f75fb",
+  "3MF/02_MIRROR_AND_LASER_COMBINED.3mf": "cb0a81592bddea1cf15948db2e19789fc075c341216240da840f23fad09c2e86",
+  "Bambu切片验证.json": "15af3dec1a445afd6bfc90b025111daa845e167ca6363900d3b05f8cef58407f",
+  "START_先读我.txt": "8521f8282c74a49cc33a5c1caf3899a15d5447d248a50c223cb86ac7168593b7",
+  "STL/00A_panel_slot_gauge.stl": "d94057c3e589e28377b265bd1bae1283f80a00331c66383b9196854c0e63a6d0",
+  "STL/00B_hole_square_gauge.stl": "3828d7d7b3dba2f99e74d836aebaadd5c0603f4ac87db40bcab6ea1a55ee46d7",
+  "STL/01_MG90S_ear_support_frame.stl": "83bc579129c1f557aca56fcd49c6e066acf2e4d0a9837a380da451179a1a2009",
+  "STL/02_MG90S_ear_clamp_bar.stl": "da31cc315e1c1bfb918684a62da5d3f2091db298d0fb61cc51f8900573496722",
+  "STL/03_square_shaft_clamp_front.stl": "62d766e18189a0b1da18a4e381f335e6da8b8431ea26a17babb867f3ff6167cc",
+  "STL/04_square_shaft_clamp_back.stl": "d4051863bcadd895635a224f4464dcc6f08983639ce5fb20da14e9a1f475a253",
+  "STL/05_mirror_tray_50p8.stl": "633ad4edf3139048d221d4e352817081a265dc68382272f35b59120613716cdd",
+  "STL/06_square_shaft_TEST_90mm.stl": "4f4d85b5984e19188e57d4f9eaa2501d60d86811dc327264db8933f03aa0e134",
+  "STL/07_journal_square_socket.stl": "67fbaf0ecc380248151ce911b6231b462f800a82e4abb90ca778c2691917c85c",
+  "STL/08_plain_thrust_seat.stl": "156cdc2b268b2b18bd35e361418f2f724ce8c6febfc116e1e38ff4a92f67b522",
+  "STL/09_LASER_45deg_PROVISIONAL.stl": "e1a4361a4580284e3449d012ad9721d10a1c4eda644d49e8748d766e80201c05",
+  "先看这里_打印与装配说明.html": "ca3dea3843e50e7969c1582df7e8b75be9723daa6376a773efd0b9f65b57c666",
+  "尺寸与网格检查.json": "affcda0a32efbe103d641581d63ee5863e1e410f17f6d07565c49fa1c4f680ef",
+  "源文件/build_print_parts.py": "102bb2eadd2611bfd0d04241e52fbca1e70aa60438ca311ee3b32375bb1c7731",
+  "源文件/requirements.txt": "44f9e5a9b398c429b54af2d5d2cb099137d39262f470547698f8bdd5a073c428",
+  "镜片短轴试装示意.png": "c7d565b259b2e1f57895397726af2ea651e9b9ff59108c951ea830c66d8f8aa5",
+  "零件预览与尺寸.png": "f3ac27f07e25040f90a0e03f06a52315244b9b54232a10b82a42f55608546817"
+}

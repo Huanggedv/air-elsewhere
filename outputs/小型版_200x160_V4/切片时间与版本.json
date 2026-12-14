@@ -1,0 +1,27 @@
+{
+  "machine": "Bambu Lab X2D 0.4 nozzle",
+  "plate_count": 2,
+  "parts_count": 8,
+  "rows": [
+    {
+      "plate": 1,
+      "seconds": 10995.630859375,
+      "grams": 151.91603088378906
+    },
+    {
+      "plate": 2,
+      "seconds": 16991.86328125,
+      "grams": 189.51144409179688
+    }
+  ],
+  "seconds_total": 27987.494140625,
+  "grams_total": 341.42747497558594,
+  "status": "structural fit prototype; laser seats/horn coupler pending",
+  "stl_sha256": {
+    "C03_service_hat.stl": "672725f9f37f218588bcd0e04d7dbc180c3bc548998e71d5966d873ab4764251",
+    "C02_city_roof.stl": "160033d9c5904aacef84e0fd94d0730a7b441c2f4f6d9133cc5de48f15b0e365",
+    "C04_floor_retaining_foot.stl": "7fcfa6a1f153e4df975343f46c0b398ee78ce37871aa0f3eb18db60ee9be73ed",
+    "C01_base_open_floor.stl": "ad102a0dc5bb68d0fe1709d9b51486ac373c82859e8f1879ae5776f5aeff67a8",
+    "C05_mirror_support_bridge.stl": "b91187e0ab034312456b994edf5ca6a626468a4c0f4a272912c3ce9a050e73bf"
+  }
+}

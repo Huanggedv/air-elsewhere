@@ -1,0 +1,121 @@
+{
+  "main": [
+    {
+      "name": "C01_base_open_floor",
+      "plate": 1,
+      "xy_mm": [
+        12,
+        12
+      ],
+      "size_mm": [
+        200.0,
+        160.0,
+        56.0
+      ],
+      "object_id": 2
+    },
+    {
+      "name": "C03_service_hat",
+      "plate": 1,
+      "xy_mm": [
+        12,
+        190
+      ],
+      "size_mm": [
+        76.0,
+        44.0,
+        3.4
+      ],
+      "object_id": 4
+    },
+    {
+      "name": "C04_floor_retaining_foot",
+      "plate": 1,
+      "xy_mm": [
+        110,
+        196
+      ],
+      "size_mm": [
+        16.0,
+        16.0,
+        6.0
+      ],
+      "object_id": 6
+    },
+    {
+      "name": "C04_floor_retaining_foot",
+      "plate": 1,
+      "xy_mm": [
+        138,
+        196
+      ],
+      "size_mm": [
+        16.0,
+        16.0,
+        6.0
+      ],
+      "object_id": 8
+    },
+    {
+      "name": "C04_floor_retaining_foot",
+      "plate": 1,
+      "xy_mm": [
+        166,
+        196
+      ],
+      "size_mm": [
+        16.0,
+        16.0,
+        6.0
+      ],
+      "object_id": 10
+    },
+    {
+      "name": "C04_floor_retaining_foot",
+      "plate": 1,
+      "xy_mm": [
+        194,
+        196
+      ],
+      "size_mm": [
+        16.0,
+        16.0,
+        6.0
+      ],
+      "object_id": 12
+    },
+    {
+      "name": "C02_city_roof",
+      "plate": 2,
+      "xy_mm": [
+        12,
+        12
+      ],
+      "size_mm": [
+        200.0,
+        160.0,
+        46.0
+      ],
+      "object_id": 14
+    },
+    {
+      "name": "C05_mirror_support_bridge",
+      "plate": 2,
+      "xy_mm": [
+        12,
+        190
+      ],
+      "size_mm": [
+        100.0,
+        30.0,
+        11.8
+      ],
+      "object_id": 16
+    }
+  ],
+  "machine": "Bambu Lab X2D 0.4 nozzle",
+  "plates": 2,
+  "objects": 8,
+  "scale": "1:1 millimetres; never scale this project in Bambu Studio",
+  "m3_clearance_mm": 3.4
+}

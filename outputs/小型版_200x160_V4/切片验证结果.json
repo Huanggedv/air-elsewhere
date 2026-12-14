@@ -1,0 +1,265 @@
+{
+    "error_string": "Success.",
+    "layer_height": 0.2800000011920929,
+    "peak_rss_mb": 494.296875,
+    "plate_index": 0,
+    "return_code": 0,
+    "sliced_plates": [
+        {
+            "feature_type_times": {
+                "Bottom surface": 180.67922973632813,
+                "Bridge": 700.6257934570313,
+                "Brim": 236.99307250976563,
+                "Custom": 284.83245849609375,
+                "Flush": 29.0,
+                "Gap infill": 187.48983764648438,
+                "Inner wall": 2278.192138671875,
+                "Internal solid infill": 978.4259033203125,
+                "Outer wall": 3574.006591796875,
+                "Overhang wall": 30.582775115966797,
+                "Sparse infill": 716.1101684570313,
+                "Support": 257.6955261230469,
+                "Support interface": 18.720685958862305,
+                "Support transition": 8.925689697265625,
+                "Top surface": 384.98895263671875,
+                "Travel": 1134.6453857421875,
+                "Undefined": 1129.4754638671875
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA00",
+                    "id": 1,
+                    "main_used_g": 151.91603088378906,
+                    "total_used_g": 151.91603088378906
+                }
+            ],
+            "id": 1,
+            "layer_filament_change": 0,
+            "main_predication": 10657.96875,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 160.0,
+                        "height": 56.0,
+                        "width": 200.0,
+                        "x": 12.0,
+                        "y": 12.0,
+                        "z": 0.0
+                    },
+                    "id": 5,
+                    "name": "C01_base_open_floor_01",
+                    "triangle_count": 3022
+                },
+                {
+                    "bbox": {
+                        "depth": 44.0,
+                        "height": 3.4000000953674316,
+                        "width": 76.0,
+                        "x": 12.0,
+                        "y": 190.0,
+                        "z": -4.7683716530855236e-08
+                    },
+                    "id": 9,
+                    "name": "C03_service_hat_02",
+                    "triangle_count": 44
+                },
+                {
+                    "bbox": {
+                        "depth": 16.0,
+                        "height": 6.0,
+                        "width": 16.0,
+                        "x": 110.0,
+                        "y": 196.0,
+                        "z": 0.0
+                    },
+                    "id": 13,
+                    "name": "C04_floor_retaining_foot_03",
+                    "triangle_count": 768
+                },
+                {
+                    "bbox": {
+                        "depth": 16.0,
+                        "height": 6.0,
+                        "width": 16.0,
+                        "x": 138.0,
+                        "y": 196.0,
+                        "z": 0.0
+                    },
+                    "id": 17,
+                    "name": "C04_floor_retaining_foot_04",
+                    "triangle_count": 768
+                },
+                {
+                    "bbox": {
+                        "depth": 16.0,
+                        "height": 6.0,
+                        "width": 16.0,
+                        "x": 166.0,
+                        "y": 196.0,
+                        "z": 0.0
+                    },
+                    "id": 21,
+                    "name": "C04_floor_retaining_foot_05",
+                    "triangle_count": 768
+                },
+                {
+                    "bbox": {
+                        "depth": 16.0,
+                        "height": 6.0,
+                        "width": 16.0,
+                        "x": 194.0,
+                        "y": 196.0,
+                        "z": 0.0
+                    },
+                    "id": 25,
+                    "name": "C04_floor_retaining_foot_06",
+                    "triangle_count": 768
+                }
+            ],
+            "times": {
+                "conflict_check_time": 36,
+                "detect_overhangs_time": 5,
+                "export_gcode_time": 564,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 49,
+                "infill_generate_time": 83,
+                "infill_time": 155,
+                "ironing_time": 0,
+                "make_perimeters_time": 96,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 1,
+                "prepare_infill_time": 72,
+                "region_split_time": 0,
+                "skirt_brim_time": 6,
+                "slice_layers_time": 29,
+                "sliced_time": 935,
+                "sliced_time_with_cache": 570,
+                "support_detect_time": 50,
+                "support_interface_time": 3,
+                "support_normal_generate_time": 99,
+                "support_toolpath_time": 5,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 13,
+                "wall_time": 67,
+                "wipe_tower_time": 5
+            },
+            "total_predication": 10995.630859375,
+            "triangle_count": 6138,
+            "warning_message": ""
+        },
+        {
+            "feature_type_times": {
+                "Bottom surface": 460.84814453125,
+                "Bridge": 1831.4873046875,
+                "Brim": 236.99310302734375,
+                "Custom": 285.2784729003906,
+                "Flush": 29.0,
+                "Gap infill": 668.171630859375,
+                "Inner wall": 1085.913818359375,
+                "Internal solid infill": 2101.367431640625,
+                "Outer wall": 2762.56591796875,
+                "Overhang wall": 231.98065185546875,
+                "Sparse infill": 597.4052734375,
+                "Support": 3057.274169921875,
+                "Support interface": 684.2538452148438,
+                "Support transition": 510.17987060546875,
+                "Top surface": 608.143310546875,
+                "Travel": 1853.03125,
+                "Undefined": 1847.371337890625
+            },
+            "filament_change_times": 0,
+            "filaments": [
+                {
+                    "filament_id": "GFA00",
+                    "id": 1,
+                    "main_used_g": 189.51144409179688,
+                    "total_used_g": 189.51144409179688
+                }
+            ],
+            "id": 2,
+            "layer_filament_change": 0,
+            "main_predication": 16654.244140625,
+            "obj_cached_cnt": 0,
+            "objects": [
+                {
+                    "bbox": {
+                        "depth": 160.0,
+                        "height": 46.0,
+                        "width": 199.99998474121094,
+                        "x": 319.20001220703125,
+                        "y": 12.0,
+                        "z": 0.0
+                    },
+                    "id": 29,
+                    "name": "C02_city_roof_07",
+                    "triangle_count": 3950
+                },
+                {
+                    "bbox": {
+                        "depth": 30.0,
+                        "height": 11.800000190734863,
+                        "width": 99.99998474121094,
+                        "x": 319.20001220703125,
+                        "y": 190.0,
+                        "z": -9.536743306171047e-08
+                    },
+                    "id": 33,
+                    "name": "C05_mirror_support_bridge_08",
+                    "triangle_count": 1618
+                }
+            ],
+            "times": {
+                "conflict_check_time": 51,
+                "detect_overhangs_time": 4,
+                "export_gcode_time": 666,
+                "flush_plan_time": 0,
+                "generate_support_material_time": 92,
+                "infill_generate_time": 85,
+                "infill_time": 117,
+                "ironing_time": 0,
+                "make_perimeters_time": 83,
+                "multifilament_segment_2d_time": 0,
+                "other_slice_time": 2,
+                "prepare_infill_time": 32,
+                "region_split_time": 0,
+                "skirt_brim_time": 8,
+                "slice_layers_time": 20,
+                "sliced_time": 1039,
+                "sliced_time_with_cache": 674,
+                "support_detect_time": 40,
+                "support_interface_time": 3,
+                "support_normal_generate_time": 45,
+                "support_toolpath_time": 8,
+                "support_tree_generate_time": 0,
+                "toolpath_time": 12,
+                "wall_time": 63,
+                "wipe_tower_time": 4
+            },
+            "total_predication": 16991.86328125,
+            "triangle_count": 5568,
+            "warning_message": ""
+        }
+    ],
+    "sparse_infill_density": 5.0,
+    "times": {
+        "export_3mf_time": 0,
+        "export_slicedata_time": 0,
+        "export_time": 0,
+        "import_time": 47,
+        "load_slicedata_time": 0,
+        "prepare_time": 53
+    },
+    "upward_compatible_machine": [
+        "Bambu Lab A1 0.4 nozzle",
+        "Bambu Lab P2S 0.4 nozzle",
+        "Bambu Lab H2S 0.4 nozzle",
+        "Bambu Lab H2D 0.4 nozzle",
+        "Bambu Lab H2D Pro 0.4 nozzle",
+        "Bambu Lab H2C 0.4 nozzle",
+        "Bambu Lab A2L 0.4 nozzle",
+        "Bambu Lab H3C 0.4 nozzle"
+    ],
+    "wall_loops": 2
+}

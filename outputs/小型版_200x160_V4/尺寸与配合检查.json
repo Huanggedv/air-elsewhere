@@ -1,0 +1,160 @@
+{
+  "units": "mm",
+  "outer_nominal_mm": [
+    200,
+    160,
+    235
+  ],
+  "actual_core_height_mm": 226,
+  "floor_acrylic_thickness_mm": 3,
+  "feet_height_mm": 6,
+  "m3_holes_mm": 3.4,
+  "m3_nut_af_mm": 5.8,
+  "panel_slot_mm": 3.4,
+  "shaft_square_mm": 8,
+  "clamp_gap_mm": 0.4,
+  "mirror_centres_z_mm": [
+    91,
+    120,
+    149
+  ],
+  "mirror_azimuths_deg": [
+    0,
+    180,
+    0
+  ],
+  "checked_motion_deg": [
+    -20,
+    20
+  ],
+  "parts": {
+    "C01_base_open_floor": {
+      "description": "200×160开底底座；底板改3mm亚克力，四个M3×16固定",
+      "quantity": 1,
+      "bbox_mm": [
+        200.0,
+        160.0,
+        56.0
+      ],
+      "volume_cm3": 204.933,
+      "watertight_single_solid": true,
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    "C02_city_roof": {
+      "description": "一体空心城市顶盖；MG90S框架M3安装长孔；激光夹具未在本件锁死",
+      "quantity": 1,
+      "bbox_mm": [
+        200.0,
+        160.0,
+        46.0
+      ],
+      "volume_cm3": 162.41,
+      "watertight_single_solid": true,
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    "C03_service_hat": {
+      "description": "可拆维修楼顶帽",
+      "quantity": 1,
+      "bbox_mm": [
+        76.0,
+        44.0,
+        3.4
+      ],
+      "volume_cm3": 5.963,
+      "watertight_single_solid": true,
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ]
+    },
+    "C04_floor_retaining_foot": {
+      "description": "底脚兼底板固定，4个；M3×16穿脚、3mm亚克力及底座角垫",
+      "quantity": 4,
+      "bbox_mm": [
+        16.0,
+        16.0,
+        6.0
+      ],
+      "volume_cm3": 1.071,
+      "watertight_single_solid": true,
+      "print_rotation_deg": [
+        0,
+        0,
+        0
+      ]
+    },
+    "C05_mirror_support_bridge": {
+      "description": "轴座承重桥；轴座22×22孔距；左端两颗M3×12；右脚支撑于扩散板上方，不穿衬片",
+      "quantity": 1,
+      "bbox_mm": [
+        100.0,
+        30.0,
+        11.8
+      ],
+      "volume_cm3": 8.95,
+      "watertight_single_solid": true,
+      "print_rotation_deg": [
+        180,
+        0,
+        0
+      ]
+    }
+  },
+  "clear_panels_mm": [
+    [
+      184,
+      136,
+      3,
+      2
+    ],
+    [
+      140,
+      136,
+      3,
+      2
+    ]
+  ],
+  "white_acrylic_mm": [
+    [
+      200,
+      160,
+      3,
+      1
+    ],
+    [
+      164,
+      130,
+      3,
+      1
+    ]
+  ],
+  "wet_bay_reserved_mm": [
+    80,
+    80,
+    120
+  ],
+  "tank_reference_max_external_mm": [
+    74,
+    74,
+    110
+  ],
+  "tank_reference_position_mm": [
+    110.5,
+    70.5,
+    47.8
+  ],
+  "water_depth_not_verified": true,
+  "final_laser_seats_not_included": true,
+  "final_horn_coupler_not_included": true,
+  "diffuser_rigid_insertion_path_checked": true,
+  "physical_assembly_not_tested": true
+}

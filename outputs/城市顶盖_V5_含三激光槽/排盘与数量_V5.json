@@ -1,0 +1,463 @@
+{
+  "main": [
+    {
+      "name": "C01_base_open_floor",
+      "plate": 1,
+      "xy_mm": [
+        12,
+        12
+      ],
+      "size_mm": [
+        200.0,
+        160.0,
+        56.0
+      ],
+      "object_id": 2
+    },
+    {
+      "name": "C05_mirror_support_bridge",
+      "plate": 1,
+      "xy_mm": [
+        12,
+        190
+      ],
+      "size_mm": [
+        100.0,
+        30.0,
+        11.8
+      ],
+      "object_id": 4
+    },
+    {
+      "name": "C04_floor_retaining_foot",
+      "plate": 1,
+      "xy_mm": [
+        130,
+        197
+      ],
+      "size_mm": [
+        16.0,
+        16.0,
+        6.0
+      ],
+      "object_id": 6
+    },
+    {
+      "name": "C04_floor_retaining_foot",
+      "plate": 1,
+      "xy_mm": [
+        156,
+        197
+      ],
+      "size_mm": [
+        16.0,
+        16.0,
+        6.0
+      ],
+      "object_id": 8
+    },
+    {
+      "name": "C04_floor_retaining_foot",
+      "plate": 1,
+      "xy_mm": [
+        182,
+        197
+      ],
+      "size_mm": [
+        16.0,
+        16.0,
+        6.0
+      ],
+      "object_id": 10
+    },
+    {
+      "name": "C04_floor_retaining_foot",
+      "plate": 1,
+      "xy_mm": [
+        208,
+        197
+      ],
+      "size_mm": [
+        16.0,
+        16.0,
+        6.0
+      ],
+      "object_id": 12
+    },
+    {
+      "name": "C02_city_roof_V5",
+      "plate": 2,
+      "xy_mm": [
+        12,
+        12
+      ],
+      "size_mm": [
+        200.0,
+        160.0,
+        64.9952
+      ],
+      "object_id": 14
+    },
+    {
+      "name": "C06_L1_service_cap",
+      "plate": 2,
+      "xy_mm": [
+        12,
+        190
+      ],
+      "size_mm": [
+        38.0,
+        42.0,
+        13.58
+      ],
+      "object_id": 16
+    },
+    {
+      "name": "C06_L2_service_cap",
+      "plate": 2,
+      "xy_mm": [
+        68,
+        190
+      ],
+      "size_mm": [
+        46.0,
+        45.0,
+        20.58
+      ],
+      "object_id": 18
+    },
+    {
+      "name": "C06_L3_service_cap",
+      "plate": 2,
+      "xy_mm": [
+        130,
+        190
+      ],
+      "size_mm": [
+        42.0,
+        42.0,
+        11.58
+      ],
+      "object_id": 20
+    },
+    {
+      "name": "C03_service_hat_V5",
+      "plate": 3,
+      "xy_mm": [
+        12,
+        12
+      ],
+      "size_mm": [
+        76.0,
+        44.0,
+        29.38
+      ],
+      "object_id": 22
+    },
+    {
+      "name": "C15_square_shaft_105",
+      "plate": 3,
+      "xy_mm": [
+        12,
+        62
+      ],
+      "size_mm": [
+        105.0,
+        8.0,
+        8.0
+      ],
+      "object_id": 24
+    },
+    {
+      "name": "C14_horn_drive_yoke",
+      "plate": 3,
+      "xy_mm": [
+        106,
+        18
+      ],
+      "size_mm": [
+        34.0,
+        16.0,
+        20.0
+      ],
+      "object_id": 26
+    },
+    {
+      "name": "C13_rear_port_anchor",
+      "plate": 3,
+      "xy_mm": [
+        214,
+        24
+      ],
+      "size_mm": [
+        26.0,
+        18.0,
+        4.0
+      ],
+      "object_id": 28
+    },
+    {
+      "name": "C17_MG90S_captive_nut_frame",
+      "plate": 3,
+      "xy_mm": [
+        150,
+        12
+      ],
+      "size_mm": [
+        56.0,
+        36.0,
+        6.0
+      ],
+      "object_id": 30
+    },
+    {
+      "name": "C10_top_wire_cover",
+      "plate": 3,
+      "xy_mm": [
+        12,
+        82
+      ],
+      "size_mm": [
+        120.0,
+        148.0,
+        1.6
+      ],
+      "object_id": 32
+    },
+    {
+      "name": "C11_rear_wire_channel",
+      "plate": 3,
+      "xy_mm": [
+        154,
+        70
+      ],
+      "size_mm": [
+        24.0,
+        172.0,
+        10.0
+      ],
+      "object_id": 34
+    },
+    {
+      "name": "C12_rear_wire_cover",
+      "plate": 3,
+      "xy_mm": [
+        192,
+        70
+      ],
+      "size_mm": [
+        24.0,
+        172.0,
+        1.6
+      ],
+      "object_id": 36
+    }
+  ],
+  "optional": [
+    {
+      "name": "02_MG90S_ear_clamp_bar",
+      "plate": 1,
+      "xy_mm": [
+        80,
+        12
+      ],
+      "size_mm": [
+        7.5,
+        30.0,
+        3.2
+      ],
+      "object_id": 2
+    },
+    {
+      "name": "02_MG90S_ear_clamp_bar",
+      "plate": 1,
+      "xy_mm": [
+        96,
+        12
+      ],
+      "size_mm": [
+        7.5,
+        30.0,
+        3.2
+      ],
+      "object_id": 4
+    },
+    {
+      "name": "08_plain_thrust_seat",
+      "plate": 1,
+      "xy_mm": [
+        120,
+        12
+      ],
+      "size_mm": [
+        32.0,
+        32.0,
+        11.0
+      ],
+      "object_id": 6
+    },
+    {
+      "name": "07_journal_square_socket",
+      "plate": 1,
+      "xy_mm": [
+        176,
+        12
+      ],
+      "size_mm": [
+        16.0,
+        16.0,
+        24.0
+      ],
+      "object_id": 8
+    },
+    {
+      "name": "03_square_shaft_clamp_front",
+      "plate": 1,
+      "xy_mm": [
+        12,
+        60
+      ],
+      "size_mm": [
+        30.0,
+        24.0,
+        15.0
+      ],
+      "object_id": 10
+    },
+    {
+      "name": "03_square_shaft_clamp_front",
+      "plate": 1,
+      "xy_mm": [
+        56,
+        60
+      ],
+      "size_mm": [
+        30.0,
+        24.0,
+        15.0
+      ],
+      "object_id": 12
+    },
+    {
+      "name": "03_square_shaft_clamp_front",
+      "plate": 1,
+      "xy_mm": [
+        100,
+        60
+      ],
+      "size_mm": [
+        30.0,
+        24.0,
+        15.0
+      ],
+      "object_id": 14
+    },
+    {
+      "name": "04_square_shaft_clamp_back",
+      "plate": 1,
+      "xy_mm": [
+        12,
+        96
+      ],
+      "size_mm": [
+        30.0,
+        24.0,
+        8.0
+      ],
+      "object_id": 16
+    },
+    {
+      "name": "04_square_shaft_clamp_back",
+      "plate": 1,
+      "xy_mm": [
+        56,
+        96
+      ],
+      "size_mm": [
+        30.0,
+        24.0,
+        8.0
+      ],
+      "object_id": 18
+    },
+    {
+      "name": "04_square_shaft_clamp_back",
+      "plate": 1,
+      "xy_mm": [
+        100,
+        96
+      ],
+      "size_mm": [
+        30.0,
+        24.0,
+        8.0
+      ],
+      "object_id": 20
+    },
+    {
+      "name": "05_mirror_tray_50p8",
+      "plate": 1,
+      "xy_mm": [
+        12,
+        150
+      ],
+      "size_mm": [
+        54.4,
+        54.4,
+        7.5
+      ],
+      "object_id": 22
+    },
+    {
+      "name": "05_mirror_tray_50p8",
+      "plate": 1,
+      "xy_mm": [
+        82,
+        150
+      ],
+      "size_mm": [
+        54.4,
+        54.4,
+        7.5
+      ],
+      "object_id": 24
+    },
+    {
+      "name": "05_mirror_tray_50p8",
+      "plate": 1,
+      "xy_mm": [
+        152,
+        150
+      ],
+      "size_mm": [
+        54.4,
+        54.4,
+        7.5
+      ],
+      "object_id": 26
+    }
+  ],
+  "coupon": [
+    {
+      "name": "K16_laser_fit_coupon",
+      "plate": 1,
+      "xy_mm": [
+        12,
+        12
+      ],
+      "size_mm": [
+        37.4355,
+        36.8982,
+        39.9299
+      ],
+      "object_id": 2
+    }
+  ],
+  "plates": 3,
+  "new_plates": [
+    2,
+    3
+  ],
+  "old_plate_reusable": 1,
+  "machine": "Bambu Lab X2D 0.4 nozzle"
+}

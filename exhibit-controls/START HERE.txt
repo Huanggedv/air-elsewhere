@@ -1,0 +1,29 @@
+Air, Elsewhere｜展演控制台
+
+1. 解压整个 ZIP，打开 Air Elsewhere - Exhibit Controls 文件夹。
+2. Mac 双击 Open Exhibit.command，终端窗口保持开着。
+   Windows 双击 Start Exhibit - Windows.bat，命令窗口保持开着。
+   然后在桌面版 Google Chrome 打开 http://127.0.0.1:8769/
+   这是这台电脑自己运行的本地地址，所以换电脑时也要先启动。
+   如果启动提示缺少 Python 3，从 https://www.python.org/downloads/ 安装后再重试。
+   Mac 也可以在这个文件夹中打开终端，运行 python3 serve.py --no-open。
+3. 用能传数据的 USB-C 线把本电脑接到 Feather。先关闭 Arduino IDE
+   的 Serial Monitor，也关闭其他占用这个串口的展演网页。
+4. 网页点 Connect Feather。在 Chrome 弹窗里选插上板子后出现的
+   USB 串口。Mac 可能显示 USB Single Serial 或 usbserial，
+   Windows 一般显示 USB 串口或 COM 号。过去授权过的端口可能自动连接。
+   看到 Feather connected 就说明握手成功。
+5. 保持 Berkeley · 4 days (offline)。这个模式自带数据。确认灯板的
+   外接 5 V 电源已开，初次测试先取消 Mirror Motion，点 Start Loop。
+   页面显示 Exhibit Running 后观察实体灯板。需要停止时点 Stop。
+
+如果只看到 Start Preview，请确认用 Chrome 打开上面的本地地址。
+直接双击 dist 里的 index.html 只能预览。
+如果没有串口，先确认数据线、USB 插口和 Serial Monitor 是否关闭。
+如果网页已运行但实体灯不亮，先确认灯板外接 5 V 支路有没有供电。
+
+激光保持断电。之前如果用外接 5 V 给 Feather 的 USB 针脚供电，
+切换到电脑 USB 前，先断电并移除那根外部供电线。灯板仍用外接 5 V。
+
+给已经烧录好程序的项目板子换电脑，直接从步骤 1 开始即可。
+Arduino - Backup.zip 是备用草图，换板或需要重新烧录时使用。

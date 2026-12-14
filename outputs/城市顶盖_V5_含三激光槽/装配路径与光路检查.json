@@ -1,0 +1,171 @@
+{
+  "checks": [
+    "C06_L1_service_cap vertical removal: passed",
+    "C06_L2_service_cap vertical removal: passed",
+    "C06_L3_service_cap vertical removal: passed",
+    "C03_service_hat_V5 vertical removal: passed",
+    "C10_top_wire_cover vertical removal: passed",
+    "L1 4mm top cable route: passed",
+    "L2 4mm top cable route: passed",
+    "L3 4mm top cable route: passed",
+    "servo 4mm top cable route: passed",
+    "4mm exterior cable route and unchanged base port: passed",
+    "L1 nominal coated-mirror ray study: passed",
+    "L2 nominal coated-mirror ray study: passed",
+    "L3 nominal coated-mirror ray study: passed"
+  ],
+  "rays": [
+    {
+      "laser": "L1",
+      "tested_servo_deg": [
+        -20,
+        20
+      ],
+      "samples": 81,
+      "nominal": {
+        "origin": [
+          48.0,
+          118.0,
+          199.0
+        ],
+        "hit": [
+          54.0,
+          101.25,
+          156.0
+        ],
+        "outgoing": [
+          0.1289335347702519,
+          0.35993945123361987,
+          -0.924023665853472
+        ],
+        "bottom_endpoint": [
+          69.09767441860465,
+          143.39767441860465,
+          47.8
+        ]
+      },
+      "hit_min": [
+        52.53869741563918,
+        100.46596129435873,
+        153.98724391984632
+      ],
+      "hit_max": [
+        54.28084968560284,
+        105.32946971467396,
+        166.47266852125256
+      ],
+      "end_min": [
+        39.00060065479444,
+        130.09761135264156,
+        47.8
+      ],
+      "end_max": [
+        94.93784521256111,
+        144.68218579513962,
+        47.8
+      ]
+    },
+    {
+      "laser": "L2",
+      "tested_servo_deg": [
+        -20,
+        20
+      ],
+      "samples": 81,
+      "nominal": {
+        "origin": [
+          87.0,
+          36.0,
+          193.0
+        ],
+        "hit": [
+          60.0,
+          58.75,
+          128.0
+        ],
+        "outgoing": [
+          -0.3650127896757559,
+          -0.3075570727823499,
+          -0.8787344936638568
+        ],
+        "bottom_endpoint": [
+          26.68615384615385,
+          30.68,
+          47.8
+        ]
+      },
+      "hit_min": [
+        60.0,
+        56.34913230425411,
+        128.0
+      ],
+      "hit_max": [
+        62.84938144110501,
+        58.75,
+        134.8596219878454
+      ],
+      "end_min": [
+        15.560445685522495,
+        13.424912975831575,
+        47.8
+      ],
+      "end_max": [
+        53.39978086432873,
+        56.25236805322334,
+        47.8
+      ]
+    },
+    {
+      "laser": "L3",
+      "tested_servo_deg": [
+        -20,
+        20
+      ],
+      "samples": 81,
+      "nominal": {
+        "origin": [
+          85.0,
+          122.0,
+          193.0
+        ],
+        "hit": [
+          60.0,
+          101.25,
+          100.0
+        ],
+        "outgoing": [
+          -0.25377686495218216,
+          0.2106347979103112,
+          -0.9440499376221176
+        ],
+        "bottom_endpoint": [
+          45.96774193548387,
+          112.8967741935484,
+          47.8
+        ]
+      },
+      "hit_min": [
+        60.0,
+        101.25,
+        100.0
+      ],
+      "hit_max": [
+        62.92637459104304,
+        103.67889091056573,
+        110.88611347868013
+      ],
+      "end_min": [
+        40.887645155334155,
+        103.56067699855708,
+        47.79999999999999
+      ],
+      "end_max": [
+        57.61368821519776,
+        121.60020023814707,
+        47.800000000000004
+      ]
+    }
+  ],
+  "precision_scope": "nominal CAD and reference module envelope only; no physical assembly or public laser-safety certification",
+  "warning": "Do not assume clear acrylic blocks visible laser radiation. Check actual reflection stops in a controlled setup before viewing."
+}

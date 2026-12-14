@@ -1,0 +1,48 @@
+{
+  "version": "V5",
+  "main_plate_times": [
+    {
+      "plate": 1,
+      "seconds": 11227.6572265625,
+      "grams": 151.66915893554688
+    },
+    {
+      "plate": 2,
+      "seconds": 25213.61328125,
+      "grams": 287.2263488769531
+    },
+    {
+      "plate": 3,
+      "seconds": 6263.45361328125,
+      "grams": 61.475284576416016
+    }
+  ],
+  "update_only_seconds": 31477.06689453125,
+  "main_object_count": 18,
+  "new_object_count": 12,
+  "base_geometry_unchanged": true,
+  "stl_sha256": {
+    "C01_base_open_floor": "ad102a0dc5bb68d0fe1709d9b51486ac373c82859e8f1879ae5776f5aeff67a8",
+    "C04_floor_retaining_foot": "7fcfa6a1f153e4df975343f46c0b398ee78ce37871aa0f3eb18db60ee9be73ed",
+    "C05_mirror_support_bridge": "b91187e0ab034312456b994edf5ca6a626468a4c0f4a272912c3ce9a050e73bf",
+    "C06_L1_service_cap": "e8b9edbd5702e0c919c08555eb0509602226ce6c331b30a75e84cb7409f18cfc",
+    "C06_L2_service_cap": "adc573cfff8340c7475e0835bf190c0f9b952fc5e70876aea75a27827273f7e4",
+    "C06_L3_service_cap": "240869e45950919e80fca13ea57efc1931cb302b5f7c3afaf260709d6623ec8e",
+    "C10_top_wire_cover": "55fcaf38de43f2dd02ac9782390b265052bd06768c438e9716b2079f481a3b74",
+    "C03_service_hat_V5": "f12a521fd84781e047eddfcc140267a8bef431b367b67df07a7593d4af7a5e06",
+    "C11_rear_wire_channel": "f28fcff9c0513c4c1a3efee99eeaaf4bcedaf10b16b85e6ed139c8ad0f342b51",
+    "C12_rear_wire_cover": "09fea86a4dedb6d733c9de9b92eba51af94a8995196094323cd96d410b4cd073",
+    "C13_rear_port_anchor": "f504381d1b8efefeb9987f92b628c8ce1dbb42b756f26e777b9f0973052a7a13",
+    "K16_laser_fit_coupon": "ed1db1a63737293c8b3516a27c7d684fd97590d367b04df13bf17a0d247c745a",
+    "C14_horn_drive_yoke": "49704ccb9bf3be4ccc788d4547ed10034b738a0eb77ccf457916b18b3fce2e6d",
+    "C15_square_shaft_105": "4845340ba064b77ec931e4f42c44921d31aff6fed629ead673a4b8eede1cf176",
+    "02_MG90S_ear_clamp_bar": "da31cc315e1c1bfb918684a62da5d3f2091db298d0fb61cc51f8900573496722",
+    "C02_city_roof_V5": "d845055bd69a701f07d13b1f5f84d233118fe0b44c1ef332c19c090b4377a97c",
+    "C17_MG90S_captive_nut_frame": "7a7ec4b67c7e71f544d42432cef857229e77fdedfc2cc619f28336673f5c46f8",
+    "03_square_shaft_clamp_front": "62d766e18189a0b1da18a4e381f335e6da8b8431ea26a17babb867f3ff6167cc",
+    "04_square_shaft_clamp_back": "d4051863bcadd895635a224f4464dcc6f08983639ce5fb20da14e9a1f475a253",
+    "05_mirror_tray_50p8": "633ad4edf3139048d221d4e352817081a265dc68382272f35b59120613716cdd",
+    "07_journal_square_socket": "67fbaf0ecc380248151ce911b6231b462f800a82e4abb90ca778c2691917c85c",
+    "08_plain_thrust_seat": "156cdc2b268b2b18bd35e361418f2f724ce8c6febfc116e1e38ff4a92f67b522"
+  }
+}

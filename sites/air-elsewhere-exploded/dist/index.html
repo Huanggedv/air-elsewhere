@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="调节 Air, Elsewhere 装置爆炸图的视角、线稿和零件样式。">
+  <title>Air, Elsewhere · 爆炸图编辑器</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="model.js"></script>
+  <script defer src="editor.js"></script>
+</head>
+<body>
+  <header class="top">
+    <div class="identity">
+      <svg class="mark" viewBox="0 0 32 32" aria-hidden="true"><path d="M4 17 16 10l12 7-12 7zm0 5 12 7 12-7M4 12l12-7 12 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/></svg>
+      <div><h1>Air, Elsewhere</h1><div class="identity-detail">爆炸图编辑器</div></div>
+    </div>
+    <div class="actions">
+      <button type="button" id="loadSettings" class="quiet">导入设置</button>
+      <input type="file" id="settingsFile" accept=".json,application/json,text/plain" hidden>
+      <button type="button" id="copySettings" class="soft">复制设置</button>
+      <button type="button" id="saveSvg" class="primary">
+        <svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M10 2.5v9m-4-4 4 4 4-4M3.5 13v4h13v-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        导出 SVG
+      </button>
+    </div>
+  </header>
+  <main class="workspace">
+    <section class="viewer" aria-label="爆炸图画布">
+      <div class="viewer-toolbar">
+        <div class="view-title">装配视图</div>
+        <div class="views" aria-label="视角预设">
+          <button type="button" data-view="axon">斜视</button>
+          <button type="button" data-view="front">正视</button>
+          <button type="button" data-view="side">侧视</button>
+          <button type="button" data-view="top">俯视</button>
+        </div>
+        <button type="button" class="icon-button" id="fullScreen" aria-label="全屏画布" title="全屏画布"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="M7 3H3v4m10-4h4v4M3 13v4h4m10-4v4h-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+      <div class="stage" id="stage">
+        <svg id="drawing" viewBox="0 0 1160 900" role="group" aria-label="可交互的装置爆炸图"></svg>
+      </div>
+      <div class="viewer-footer">
+        <span>拖动旋转 · 滚轮缩放 · 点标注编辑零件</span>
+        <button type="button" class="quiet" id="resetView">重置视角</button>
+      </div>
+    </section>
+    <aside class="inspector" aria-label="绘图设置">
+      <div class="tabs" role="tablist" aria-label="设置范围">
+        <button type="button" id="globalTab" role="tab" aria-controls="globalPanel" aria-selected="true">整体</button>
+        <button type="button" id="partTab" role="tab" aria-controls="partPanel" aria-selected="false">零件</button>
+      </div>
+      <div class="panels">
+        <section id="globalPanel" role="tabpanel" aria-labelledby="globalTab">
+          <fieldset>
+            <legend>构图</legend>
+            <label class="ranged"><span>爆炸程度 <output id="explodeRead"></output></span><input aria-label="爆炸程度" data-global="explode" type="range" min="0" max="1.8" step=".01"></label>
+            <div class="pair">
+              <label class="ranged"><span>水平角 <output id="yawRead"></output></span><input aria-label="水平角" data-global="yaw" type="range" min="-180" max="180" step="1"></label>
+              <label class="ranged"><span>俯仰角 <output id="pitchRead"></output></span><input aria-label="俯仰角" data-global="pitch" type="range" min="-30" max="89" step="1"></label>
+            </div>
+            <label class="ranged"><span>缩放 <output id="zoomRead"></output></span><input aria-label="缩放" data-global="zoom" type="range" min=".55" max="1.65" step=".01"></label>
+          </fieldset>
+          <fieldset>
+            <legend>线稿</legend>
+            <div class="color-grid">
+              <label>背景<input type="color" data-global="background" aria-label="背景颜色"></label>
+              <label>线条<input type="color" data-global="line" aria-label="整体线条颜色"></label>
+              <label>文字<input type="color" data-global="text" aria-label="文字颜色"></label>
+            </div>
+            <label class="ranged"><span>线条粗细 <output id="widthRead"></output></span><input aria-label="整体线宽" type="range" data-global="width" min=".35" max="3" step=".05"></label>
+            <label class="row">线型<select aria-label="整体线型" data-global="style"><option value="solid">实线</option><option value="dash">虚线</option><option value="dot">点线</option></select></label>
+            <label class="row">橙蓝高亮<input class="switch" type="checkbox" data-global="accents"></label>
+          </fieldset>
+          <fieldset>
+            <legend>标注与剖视</legend>
+            <label class="row">零件名称与引线<input class="switch" type="checkbox" data-global="labels"></label>
+            <label class="row">标注语言<select data-global="language"><option value="en">English</option><option value="zh">中文</option></select></label>
+            <label class="row">引线线型<select data-global="leaderStyle"><option value="solid">实线</option><option value="dash">虚线</option><option value="dot">点线</option></select></label>
+            <label class="ranged"><span>引线粗细 <output id="leaderWidthRead"></output></span><input aria-label="引线粗细" type="range" data-global="leaderWidth" min=".35" max="2.5" step=".05"></label>
+            <label class="row">装配参考线<input class="switch" type="checkbox" data-global="guides"></label>
+            <label class="row">雾化水盒剖视<input class="switch" type="checkbox" data-global="cutaway"></label>
+          </fieldset>
+          <div class="bottom-actions"><button type="button" id="saveSettings" class="soft">下载设置</button><button type="button" id="resetAll" class="quiet">恢复默认</button></div>
+        </section>
+        <section id="partPanel" role="tabpanel" aria-labelledby="partTab" hidden>
+          <fieldset>
+            <legend>选择零件</legend>
+            <label class="select-block"><span class="sr-only">零件名称</span><select id="partPicker"></select></label>
+            <div class="part-note" id="partNote" hidden>雾化头跟着水盒移动，保持在水盒内。</div>
+            <label class="row">显示零件<input class="switch" type="checkbox" data-part="visible"></label>
+            <label class="row">显示标注<input class="switch" type="checkbox" data-part="label"></label>
+          </fieldset>
+          <fieldset>
+            <legend>零件线稿</legend>
+            <label class="row">跟随整体线色<input class="switch" type="checkbox" id="inheritColor"></label>
+            <label class="row">线条颜色<input type="color" data-part="color" aria-label="零件线颜色"></label>
+            <label class="row">线型<select data-part="style"><option value="">跟随整体</option><option value="solid">实线</option><option value="dash">虚线</option><option value="dot">点线</option></select></label>
+            <label class="ranged"><span>线宽倍率 <output id="partWidthRead"></output></span><input aria-label="零件线宽倍率" type="range" data-part="width" min=".3" max="3" step=".05"></label>
+          </fieldset>
+          <fieldset id="partPlacement">
+            <legend>零件位置</legend>
+            <label class="ranged"><span>分离倍率 <output id="partExplodeRead"></output></span><input aria-label="零件分离倍率" type="range" data-part="explode" min="0" max="2" step=".025"></label>
+            <label class="ranged"><span>X 位移 <output id="partXRead"></output></span><input aria-label="零件 X 位移" type="range" data-part="x" min="-75" max="75" step="1"></label>
+            <label class="ranged"><span>Y 位移 <output id="partYRead"></output></span><input aria-label="零件 Y 位移" type="range" data-part="y" min="-75" max="75" step="1"></label>
+            <label class="ranged"><span>Z 位移 <output id="partZRead"></output></span><input aria-label="零件 Z 位移" type="range" data-part="z" min="-75" max="75" step="1"></label>
+          </fieldset>
+          <div class="bottom-actions"><button type="button" id="resetPart" class="soft">恢复此零件</button></div>
+        </section>
+      </div>
+    </aside>
+  </main>
+  <div class="toast" id="toast" role="status" hidden></div>
+</body>
+</html>

@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Air, Elsewhere — Process Journal</title>
+</head>
+<body>
+<article>
+<h1>Project 2 · Air, Elsewhere</h1>
+<p><strong>TDF Physical Computing · Project 2 · Ambient Display</strong></p>
+<p>Process journal by Chloe Huang · November 22–29, 2026</p>
+<p>Air, Elsewhere translates Berkeley’s air quality and wind into light and motion inside a small enclosure. PM2.5 sets the color of an 8 × 8 LED matrix, and wind speed sets how quickly a column of mirrors swings. A diffuser softens the LEDs into a field of light. I wanted the atmosphere to change slowly enough to be noticed from the corner of the eye, without a screen on the object.</p>
+
+<h2>November 22, 2026 · Fabrication · Giving air a physical form</h2>
+<p>I explored an enclosure that layered a dark base, a transparent viewing chamber and a moving reflective element. A sculpted, skyline-like top was one early way to frame the idea of a city. The first layout studies clarified what the object actually needed: a place for the light to spread, support for a vertical moving shaft, access to the electronics and room for a separate mist source.</p>
+<p>The design question became how much of the enclosure could disappear visually while still making the mechanism easy to test. I separated the top, base, viewing panels and mirror hardware so that I could revisit one part without remaking the whole object.</p>
+
+<h3>How the layers fit together</h3>
+<p>The initial section set the load path and the viewing path. The base carried the enclosure and electronics. The light entered the chamber through the diffuser, while the lower shaft support and roof-mounted motor defined the rotating axis. This made access above and below the chamber a design constraint from the start.</p>
+<p><img src="assets/early-layers.jpg" alt="Early mechanical section and layered enclosure diagram"></p>
+<p><em>November 22. Early mechanical section showing the base, viewing chamber, mirror shaft and top assembly. This is the planning version; later drawings document the changes.</em></p>
+<p><img src="assets/early-base.jpg" alt="Early expanded base assembly drawing"></p>
+<p><em>Early base assembly. This view helped identify where fasteners, feet and service access would compete for space.</em></p>
+
+<h2>November 22, 2026 · Microelectronics · Planning separate tests for light and motion</h2>
+<p>I mapped the planned outputs before trying to run them together. The ESP32 would control an addressable LED matrix and a micro servo. Light would carry the air-quality signal while the mirrors would carry the wind signal. The mist source would have its own supply and remain physically separate from the dry electronics.</p>
+<p>I chose a staged test order: get a serial response from the controller, check the servo without the mirror load, confirm that the LED matrix can receive a known test pattern, then combine the outputs. That sequence gave me a way to distinguish a software response from a motor or light that was actually receiving power.</p>
+
+<h2>November 23, 2026 · Fabrication · Printing the joint before the whole object</h2>
+<p>The early render helped me examine the relationship between mist, reflection and the enclosure. At the printer, the immediate question was smaller: would the shaft, clamps, fasteners and lower support actually fit? I handled a fit coupon and dry-assembled the square shaft before committing to the larger parts. The coupon made assembly tolerance tangible. A part can fit in CAD and still be hard to insert, turn or remove with a real print.</p>
+<p><img src="assets/early-concept.jpg" alt="Early concept rendering of the atmospheric enclosure"></p>
+<p><em>Early concept rendering, November 23. The image records an intended material and lighting arrangement.</em></p>
+<p><img src="assets/fit-tests.jpg" alt="Two process photographs showing a tolerance coupon and a shaft dry fit"></p>
+<p><em>November 23. The small printed samples let me check the interface before spending a full print on the housing.</em></p>
+
+<h3>Three reasons to revise the print</h3>
+<p>The next CAD studies reduced the independent components, then hollowed bulky parts to reduce material. The priority shifted to smaller, repeatable parts and replaceable assemblies. On the test pieces I could handle the square interface and inspect the fastener clearance before risking a longer enclosure print.</p>
+<p><img src="assets/v2-integrated.jpg" alt="V2 simplified integrated prototype print preview"></p>
+<p><em>V2 grouped more of the geometry into integrated parts. This was a CAD and slicing study.</em></p>
+<p><img src="assets/v3-lightweight.jpg" alt="V3 hollowed component and print arrangement preview"></p>
+<p><em>V3 opened volumes where they did not need to be solid. It was a lighter manufacturing proposal.</em></p>
+<p><img src="assets/v4-compact.jpg" alt="Compact V4 envelope and internal layout drawing"></p>
+<p><em>V4 fixed the physical footprint at 200 × 160 mm and let me compare the stack-up and component layout before the V6 base was split.</em></p>
+
+<h2>November 24, 2026 · Fabrication · Splitting the base after print failures</h2>
+<p>The large one-piece base repeatedly failed to print, so I split the 200 × 160 mm footprint into two independent pieces. The replacement halves were modeled at 96 × 160 × 56 mm and 104 × 160 × 56 mm. The split kept the foot mounting and viewing-panel slots aligned with the enclosure while making each half a separate print.</p>
+<p>The seam added a new assembly problem: the two sides had to sit flat and stay aligned where the acrylic entered the slot. I checked the fastener access and kept the bottom plate as a common alignment surface. I also moved toward a simple flat top so the next print could prove the servo mounting and fit before any decorative roof work.</p>
+<p><img src="assets/split-base.jpg" alt="CAD and assembly documentation for the two-piece base"></p>
+<p><em>The split-base drawing records the seam, fasteners and alignment surfaces. It is a design check of the replacement parts.</em></p>
+
+<h3>Roof and access</h3>
+<p>I modeled a more irregular block roof as another way to keep the city reference and conceal hardware. It also added long prints and made access to the mechanism harder. The plain lid became the practical prototype: I could align the motor and shaft, reach the connection and open the chamber without committing to another roof print. The printed lid retained the rear cable notch and a common mounting footprint.</p>
+<p><img src="assets/block-roof.jpg" alt="Abandoned sculpted block roof variation"></p>
+<p><em>November 24. The abstract block roof explored wider and narrower volumes. The working prototype moved on to a flat, removable lid.</em></p>
+<p><img src="assets/flat-lid-layout.jpg" alt="Flat lid drawing showing its mounting and service layout"></p>
+<p><em>Flat lid plan. I used the printed layout to distinguish mounting holes from the larger opening that the moving horn needed.</em></p>
+<h2>November 27, 2026 · Fabrication · Matching the acrylic to the printed slots</h2>
+<p>The enclosure stayed at a 200 × 160 mm footprint. The acrylic cut outlines used the slot geometry and the way two perpendicular panels meet at each corner. The original panel rectangles interfered in the model with 1/8-inch material, so the corrected outlines reduced the shared height to 135.6 mm and trimmed the front and side widths independently.</p>
+<table><thead><tr><th>Part</th><th>Cut or printed size</th><th>Fit decision</th></tr></thead><tbody><tr><td>Front and back clear panels</td><td>183.6 × 135.6 mm</td><td>Width sized for the long slots and adjacent side panels.</td></tr><tr><td>Left and right clear panels</td><td>139.4 × 135.6 mm</td><td>Shared height with the front and back. Short edges fit a different opening.</td></tr><tr><td>Flat printed lid and bottom plate</td><td>200 × 160 × 3 mm nominal</td><td>The bottom plate could be printed in two overlapping pieces. The top stayed removable.</td></tr><tr><td>Earlier full-width diffuser</td><td>164 × 130 mm</td><td>Used before the reservoir took a dedicated space below the display.</td></tr><tr><td>Revised dry-side diffuser</td><td>90 × 130 mm</td><td>Left-side light diffusion with the right side open for the separate reservoir.</td></tr></tbody></table>
+<p>I kept the cut files at 1:1 and checked the actual outline in Illustrator, since the artboard and the part itself are different sizes. A 3.175 mm sheet in a 3.4 mm nominal slot leaves only 0.225 mm total clearance before print variation, so a scrap dry fit was more useful than making the cut lines tighter in CAD.</p>
+
+<h2>November 27, 2026 · Fabrication · Making the mirror drive serviceable</h2>
+<p>I dry-fitted the MG90S in a printed bracket above the flat lid. The bracket clamps the servo body. The circular opening provides room for the horn to move, and the horn engages a fork on the square shaft below the lid. The lower support locates the shaft. I could see which parts were responsible for driving the shaft and which parts were responsible for keeping it aligned.</p>
+<p>The mirror trays changed the order of assembly. Once a mirror was in its tray, reaching the screws behind it became much harder. The fitting photos made the tool-access problem visible, so I planned to install and tighten the tray hardware before seating the mirrors. Keeping the trays and clamps as separate parts also gave me a way to rework one level independently.</p>
+<p><img src="assets/lid-drive.jpg" alt="Servo clamp, horn clearance and shaft dry-fit photographs"></p>
+<p><em>November 27. I checked the clamp, the movement envelope at the lid and the shaft alignment separately.</em></p>
+<p><img src="assets/mirror-hardware.jpg" alt="Photographs of a mirror tray, fasteners behind the tray, and the assembled column"></p>
+<p><em>November 27. The tray edges hold the mirrors, but the concealed screws determine the useful assembly order.</em></p>
+
+<h3>Mechanical sequence and access</h3>
+<p>The structural model uses an 8 × 8 × 105 mm square shaft. The servo bracket locates the body, the horn and fork transfer the rotation, and the lower support closes the load path. The three tray positions alternate around the center. For assembly I could preset the nuts before closing the clamp, tighten the tray before it hid the screw access, seat the mirror, and then center and dry-fit the drive. The lid did not have to carry the shaft weight on the motor alone.</p>
+<p><img src="assets/servo-shaft.jpg" alt="Servo horn, drive fork and square shaft assembly diagram"></p>
+<p><em>Drive assembly. The drawing separates the lid-mounted servo and arm from the shaft, which makes it clear what has to be aligned before the lid is tightened.</em></p>
+<p><img src="assets/mirror-assembly.jpg" alt="Mirror tray, clamp collar and square column assembly diagram"></p>
+<p><em>Mirror assembly. The separate clamp halves and trays make each mirror level serviceable.</em></p>
+<p><img src="assets/driver-clearance.jpg" alt="Screwdriver access study for the mirror holder"></p>
+<p><em>I used this view to plan the order of fastening when an installed tray blocked a screwdriver.</em></p>
+
+<h2>November 27, 2026 · Microelectronics · Isolating power from signal problems</h2>
+<p>I started with the Feather on a breadboard and a 74AHCT125 buffer between its logic outputs and the 5 V peripherals. I drew the signal and power paths separately because both can produce the same symptom: the software responds, but the actuator does nothing. USB powered the Feather on the bench while a regulated external 5 V supply powered the buffer, LED matrix and servo. The branches shared ground.</p>
+<p>For the servo, a short back-and-forth command on the unloaded horn gave a clearer result than a small isolated twitch. I increased the sweep in stages with the horn unloaded. Fitting the mirror shaft was a separate check because alignment, available travel and load all change once the mechanism is assembled.</p>
+<p><img src="assets/bench-wiring.jpg" alt="Bench photographs of Feather wiring, the labeled LED matrix connectors, and the 5 V terminal"></p>
+<p><em>November 27. I traced the board pins, the labeled matrix connectors and the supply terminal before combining the tests.</em></p>
+<p><img src="assets/signal-and-power.png" alt="Functional diagram tracing LED data and servo PWM through the level shifter and showing the shared ground and 5 V branch"></p>
+<p><em>Signal and power analysis. GPIO 27 feeds LED data through the buffer and a 330 Ω series resistor. GPIO 33 drives the servo through the other buffer channel. The 5 V supply and the shared ground complete the electrical paths.</em></p>
+
+<h3>Electrical bring-up against the physical parts</h3>
+<p>My test order was serial acknowledgement, servo with the horn free, matrix white test and then the combination. The matrix has a direction: the wire must enter <code>DIN</code>. A controller reply alone could not tell me whether the data entered that end or whether the external supply connection was sound.</p>
+<p><img src="assets/bench-full.jpg" alt="Earlier complete bench wiring drawing for controller, buffer, matrix and servo"></p>
+<p><em>Bench wiring reference. The operating sketch exercised the matrix and servo separately before the combined test.</em></p>
+<p><img src="assets/matrix-din.jpg" alt="Detail showing LED input, resistor and separate power connections"></p>
+<p><em>Matrix-specific reference. It helped trace the data connection separately from the connector carrying power.</em></p>
+
+<h2>November 28, 2026 · Fabrication · Separating the wet and dry areas</h2>
+<p>The open-cup mist test on November 27 produced visible mist, but the shallow container let water splash out. I revised the layout so a taller rectangular reservoir could sit directly on the right side of the base. A dedicated lid opening gives mist a route upward, and a rear exit keeps the wet-side cable separate from the board and its connections.</p>
+<p>I kept the left-side frosted acrylic for diffusion and used a separate support bridge under the mirror shaft. The bridge gives the shaft a mechanical support independent of the acrylic, and the reservoir can be lifted out. The CAD revision still needed a real check for leakage, condensation and cable clearance with the lid in place.</p>
+<p><img src="assets/wet-dry-tests.jpg" alt="Open-cup fog test, shaft support bridge, and open enclosure with electronics"></p>
+<p><em>November 27–28. The cup test, bridge dry fit and open-base photo show why the wet path, structural support and electronics occupy different parts of the enclosure.</em></p>
+<p><img src="assets/waterbox-lid.jpg" alt="CAD plan of the revised reservoir lid and its openings"></p>
+<p><em>Reservoir lid study, November 28. The outlet and cable opening are modeled features awaiting a full wet test.</em></p>
+
+<h3>Wet-side layout and the shaft load path</h3>
+<p>The first arrangement put a small cup on the upper platform. The revised reservoir uses the depth of the base instead, at about 70 × 76 × 110 mm in the model. A removable vented lid leaves more room above the water and provides a predictable exit for mist. The diffuser stops at the edge of the dry bay so the reservoir does not obstruct the light.</p>
+<p>I kept the rear cable route separate from the electronics and tested the bridge as a removable mechanical part. The bridge spans the diffuser area and supports the lower shaft mount. One water-box 3MF export produced a slicer error, so the individual cup and lid meshes provided a simpler import path. The fit, venting and water behavior still needed to be checked with the real parts.</p>
+<p><img src="assets/wet-side-routes.jpg" alt="Dry-side wiring and wet-side reservoir routing study"></p>
+<p><em>Intermediate cable-routing study. It records the separation between the dry-side wiring and the independently routed mist cable.</em></p>
+<p><img src="assets/mirror-bridge.jpg" alt="Load-bearing bridge installation and diffuser relationship"></p>
+<p><em>Bridge installation diagram. The shaft support sits on its own mechanical bridge and the acrylic can continue to act as a diffuser.</em></p>
+
+<h2>November 28, 2026 · Microelectronics · From a white test to a moving light field</h2>
+<p>The matrix stayed dark during several test runs even when the controller could receive commands. I verified that the data lead went to <code>DIN</code>, checked the common ground and revisited the 5 V screw terminal. After reseating the power connection, a full white test lit the matrix. This made the supply connection a stronger lead than changing the animation code. The build used a 1000 µF capacitor across the matrix supply near the input.</p>
+<p>With the matrix responding, I looked at the effect across all 64 pixels. A uniform color made the light read as one flat surface, and an early tint looked close to white. A copper-orange test made the movement easier to see. I kept the luminance wave across columns and later tuned the palette to move from a distinctly cold blue toward red-orange. The result uses one changing hue field with moving variation in brightness.</p>
+<p><img src="assets/matrix-test.jpg" alt="The polarized bulk capacitor and unlit addressable LED matrix on the bench"></p>
+<p><em>November 28. These photos show the capacitor and matrix hardware. The white-light and wave observations came from the powered tests.</em></p>
+
+<h3>What each test ruled out</h3>
+<table><thead><tr><th>Observation</th><th>Next check</th><th>What changed</th></tr></thead><tbody><tr><td>Serial answered, the servo barely moved.</td><td>I tested a short alternating command on the unloaded horn.</td><td>The visible swap in position established that the motor could move before coupling it to the column.</td></tr><tr><td>Full white stayed dark.</td><td>I traced DIN and ground, then reseated the external 5 V connection.</td><td>The next white test lit the full matrix.</td></tr><tr><td>The first wave read almost white.</td><td>I compared a stronger copper sample with the cooler end of the palette.</td><td>The motion stayed in brightness while the color became legible.</td></tr></tbody></table>
+
+<h2>November 29, 2026 · Microelectronics · Turning a one-minute demo into an exhibit loop</h2>
+<p>A minute-long animation worked as a proof of concept, but the exhibit needed to run for an afternoon. I used Open-Meteo’s hourly data for Berkeley and paired PM2.5 and wind by timestamp. I stored four complete local days, November 23–26, so the display could move through genuinely different conditions before repeating. At the default speed each 24-hour day takes one minute. Interpolation between hourly samples keeps the color and motion from jumping abruptly.</p>
+<p><img src="assets/berkeley-data.png" alt="Line charts for the actual four-day Berkeley PM2.5 and wind recording"></p>
+<p><em>Hourly source data. The two signals vary independently. The firmware maps the PM2.5 range to color and the wind series to the period of a bounded servo sweep.</em></p>
+<p><img src="assets/system-overview.png" alt="System architecture showing how Berkeley hourly data becomes matrix color and mirror movement"></p>
+<p><em>System analysis. The same aligned hourly recording drives two different outputs. The LED matrix changes color and brightness, while the servo changes the orientation of the mirrors.</em></p>
+<p>The firmware tests confirmed that the Feather could run the stored sequence on startup, finish all 96 hours and return to the first hour of the next loop. I also kept a local Chrome control panel for setup. I separated the preview from USB control and made <strong>Connect Feather</strong> an explicit step because the preview could appear to work while the physical device was disconnected. The browser successfully connected to the board over USB.</p>
+<p><img src="assets/firmware-flow.png" alt="Firmware flowchart from power-on through loading, interpolation, output and frame rollover"></p>
+<p><em>Firmware flow. The showcase starts from the recording on the board; USB is useful for bench adjustments.</em></p>
+<p>The controller reported a four-minute default. I checked the rollover with an accelerated test setting. My remaining exhibit check is an extended test with the mounted mirrors, the final power wiring and the reservoir in place, looking for binding, supply interruptions, splashes and condensation.</p>
+
+<h3>Implementation details</h3>
+<p>Each display frame blends between two adjacent recorded hours, including the transition from the last hour to the first. The servo uses an oscillation around its center; wind changes the length of the cycle while the preset command range stays bounded. The light pattern updates separately from the hourly data so the wave continues between readings.</p>
+<pre><code>apiPm25 = before.pm25 + (after.pm25 - before.pm25) * part;
+apiWind = before.windKmh + (after.windKmh - before.windKmh) * part;</code></pre>
+<p>Two exhibit paths came out of the tests. The browser can connect over USB to adjust or stop the playback, and the standalone program can start its stored loop after power-on. The controller logic and USB handshake were checked. The extended assembled run with a single supply and the wet compartment remained a separate physical acceptance test.</p>
+
+<h2>References</h2>
+<ul>
+<li><a href="https://open-meteo.com/en/docs/air-quality-api">Open-Meteo Air Quality API</a>, PM2.5 input</li>
+<li><a href="https://open-meteo.com/en/docs/historical-weather-api">Open-Meteo Historical Weather API</a>, wind-speed input</li>
+<li><a href="https://learn.adafruit.com/adafruit-esp32-feather-v2/pinouts">Adafruit ESP32 Feather V2 pinout</a></li>
+<li><a href="https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf">TI SN74AHCT125 datasheet</a></li>
+</ul>
+</article>
+</body>
+</html>
